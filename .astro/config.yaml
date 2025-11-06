@@ -1,0 +1,7 @@
+project:
+    name: airflow-project
+
+postgres:
+    port: 5500
+webserver:
+    port: 8080
